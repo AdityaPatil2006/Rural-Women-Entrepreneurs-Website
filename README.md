@@ -8,7 +8,7 @@ The website provides bilingual (Marathi + English) content, easy navigation, and
 ---
 
 ## 🌐 Live Website
-🔗 [Visit the Live Website](rural-women-entrepreneurs-website.vercel.app)
+🔗 [Visit the Live Website](https://rural-women-entrepreneurs-website.vercel.app)
 
 ---
 
